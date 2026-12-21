@@ -25,19 +25,21 @@ README_ROWS = int(os.environ.get("README_ROWS", "10"))
 
 
 def api(path):
+    """GET a path or full URL; returns (json, next_url) following the Link header."""
     req = urllib.request.Request(
-        "https://api.github.com" + path,
+        path if path.startswith("https://") else "https://api.github.com" + path,
         headers={"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
                  "User-Agent": "advisory-list"} | ({"Authorization": f"Bearer {TOKEN}"} if TOKEN else {}),
     )
     for attempt in range(4):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
-                return json.load(r)
+                m = re.search(r'<([^>]+)>;\s*rel="next"', r.headers.get("Link") or "")
+                return json.load(r), (m.group(1) if m else None)
         except urllib.error.HTTPError as e:
             if e.code in (403, 404):  # repo gone, private, or advisories unavailable
                 print(f"skip {path}: HTTP {e.code}", file=sys.stderr)
-                return []
+                return [], None
             if e.code < 500 or attempt == 3:
                 raise
         except (urllib.error.URLError, TimeoutError, OSError):
@@ -50,9 +52,9 @@ def collect(repos):
     out = []
     for n, repo in enumerate(repos, 1):
         print(f"[{n}/{len(repos)}] {repo}", file=sys.stderr, flush=True)
-        page = 1
-        while True:
-            items = api(f"/repos/{repo}/security-advisories?state=published&per_page=100&page={page}")
+        url = f"/repos/{repo}/security-advisories?state=published&per_page=100"
+        while url:
+            items, url = api(url)
             for a in items:
                 credited = any((c.get("user") or {}).get("login", "").lower() == USER.lower()
                                for c in (a.get("credits_detailed") or []))
@@ -74,9 +76,6 @@ def collect(repos):
                     "published_at": a.get("published_at"),
                     "credits": len(a.get("credits_detailed") or []),
                 })
-            if len(items) < 100:
-                break
-            page += 1
     out.sort(key=lambda x: (SEV_ORDER.get(x["severity"], 9), -(x["cvss_score"] or 0), x["published_at"] or ""))
     return out
 
