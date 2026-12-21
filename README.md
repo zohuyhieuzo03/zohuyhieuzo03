@@ -31,15 +31,10 @@
 
 ### 🔓 Security research
 
-Independent vulnerability research on open-source projects, disclosed privately through GitHub Security Advisories. A selection of published ones:
+Independent vulnerability research on open-source projects, disclosed privately through GitHub Security Advisories. Updated daily from the advisories I'm credited on:
 
-| Severity | Advisory | Issue |
-|---|---|---|
-| 🔴 Critical 9.8 | [PraisonAI](https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-9426-q567-pc36) | Security hardening across servers, file and network access |
-| 🟠 High 7.7 | [MikroDash](https://github.com/SecOps-7/MikroDash/security/advisories/GHSA-mcwr-rm79-fr4h) | Delegated device manager can read a router's stored password |
-| 🟡 Medium 6.5 | [anymd](https://github.com/SylphxAI/anymd/security/advisories/GHSA-8xpx-j7h9-4fpf) | EPUB spine repetition causes unbounded CPU and memory use |
-| 🟡 Medium 5.4 | [Homer](https://github.com/sipcapture/homer/security/advisories/GHSA-9r5f-8f6c-8pff) | Non-admin users can write subscriptions and delete all alerts |
-| 🟡 Medium 5.3 | [Moquette](https://github.com/moquette-io/moquette/security/advisories/GHSA-x2j5-qv8x-pv3j) | Session takeover replays queued messages without re-authorization |
+<!-- advisories:start -->
+<!-- advisories:end -->
 
 ### 🧰 Projects
 
