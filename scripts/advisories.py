@@ -110,8 +110,8 @@ def main():
         open(data_path, "w").write(payload)
     readme_path = os.path.join(ROOT, "README.md")
     readme = open(readme_path).read()
-    new = re.sub(r"(<!-- advisories:start -->\n).*?(\n<!-- advisories:end -->)",
-                 lambda m: m.group(1) + readme_block(items) + m.group(2), readme, flags=re.S)
+    new = re.sub(r"<!-- advisories:start -->.*?<!-- advisories:end -->",
+                 lambda m: "<!-- advisories:start -->\n" + readme_block(items) + "\n<!-- advisories:end -->", readme, flags=re.S)
     if new != readme:
         open(readme_path, "w").write(new)
     print(f"{len(items)} advisories from {len(repos)} repos")
