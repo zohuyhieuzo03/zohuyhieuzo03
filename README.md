@@ -34,6 +34,22 @@
 Independent vulnerability research on open-source projects, disclosed privately through GitHub Security Advisories. Updated daily from the advisories I'm credited on:
 
 <!-- advisories:start -->
+**29 published advisories** (1 critical, 7 high, 15 medium, 6 low).
+
+| Severity | Project | Issue | CVE |
+|---|---|---|---|
+| 🔴 Critical 9.8 | [PraisonAI](https://github.com/MervinPraison/PraisonAI/security/advisories/GHSA-9426-q567-pc36) | Security hardening across servers, file and network access in PraisonAI 4.8.0 | – |
+| 🟠 High 7.8 | [tree-sitter-language-pack](https://github.com/xberg-io/tree-sitter-language-pack/security/advisories/GHSA-2r66-mx56-cpj6) | ts-pack loads native grammar libraries from a repo-local language-pack.toml cache_dir, giving code execution when run inside an untrusted repository | – |
+| 🟠 High 7.7 | [MikroDash](https://github.com/SecOps-7/MikroDash/security/advisories/GHSA-mcwr-rm79-fr4h) | A delegated device manager could redirect a router and receive its stored RouterOS password | – |
+| 🟠 High 7.5 | [ImageScript](https://github.com/imagescript/ImageScript/security/advisories/GHSA-6wqx-h379-jg8r) | Unbounded WOFF table allocation / decompression bomb in fromWOFF() lets a small SVG or font exhaust memory (bypasses maxPixels) | – |
+| 🟠 High 7.5 | [fast-csv](https://github.com/C2FO/fast-csv/security/advisories/GHSA-5c2q-v5mr-xv2r) | @fast-csv/parse is vulnerable to denial of service via unterminated rows and quoted fields | – |
+| 🟠 High 7.1 | [sharp](https://github.com/code16/sharp/security/advisories/GHSA-qjrw-7726-v758) | Embed form endpoints act as a signing oracle for upload path signatures, allowing arbitrary file read (bypass of GHSA-4qrp-9h7g-2ppj) | – |
+| 🟠 High 7.1 | [sharp](https://github.com/code16/sharp/security/advisories/GHSA-hf69-p9w2-m92c) | Quick creation endpoints do not authorize the form entity, allowing records to be created in any entity (bypass of GHSA-vmwx-m75v-qvch) | – |
+| 🟠 High 7.1 | [ogx](https://github.com/ogx-ai/ogx/security/advisories/GHSA-x2xp-mpwv-4hjg) | Cross-tenant broken object level authorization in the built-in Skills provider | – |
+| 🟡 Medium 6.8 | [filebrowser](https://github.com/gtsteffaniak/filebrowser/security/advisories/GHSA-823x-gh7f-grmf) | Symlinks bypass user scopes and deny rules on watcher, download, upload, copy, view and WebDAV | – |
+| 🟡 Medium 6.5 | [anymd](https://github.com/SylphxAI/anymd/security/advisories/GHSA-8xpx-j7h9-4fpf) | EPUB spine repetition causes unbounded output/CPU/memory amplification in the read path (11 KB file -> minutes of CPU or OOM) | – |
+
+Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (19 more).
 <!-- advisories:end -->
 
 ### 🧰 Projects
