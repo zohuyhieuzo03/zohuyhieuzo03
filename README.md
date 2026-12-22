@@ -34,7 +34,7 @@
 Independent vulnerability research on open-source projects, disclosed privately through GitHub Security Advisories. Updated daily from the advisories I'm credited on:
 
 <!-- advisories:start -->
-**29 published advisories** (1 critical, 7 high, 15 medium, 6 low).
+**30 published advisories** (1 critical, 7 high, 16 medium, 6 low).
 
 | Severity | Project | Issue | CVE |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Independent vulnerability research on open-source projects, disclosed privately 
 | 🟡 Medium 6.8 | [filebrowser](https://github.com/gtsteffaniak/filebrowser/security/advisories/GHSA-823x-gh7f-grmf) | Symlinks bypass user scopes and deny rules on watcher, download, upload, copy, view and WebDAV | – |
 | 🟡 Medium 6.5 | [anymd](https://github.com/SylphxAI/anymd/security/advisories/GHSA-8xpx-j7h9-4fpf) | EPUB spine repetition causes unbounded output/CPU/memory amplification in the read path (11 KB file -> minutes of CPU or OOM) | – |
 
-Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (19 more).
+Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (20 more).
 <!-- advisories:end -->
 
 ### 🧰 Projects

@@ -301,6 +301,19 @@
       "credits": 1
     },
     {
+      "repo": "Unleash/unleash",
+      "ghsa_id": "GHSA-fgp5-pmq3-9469",
+      "cve_id": null,
+      "url": "https://github.com/Unleash/unleash/security/advisories/GHSA-fgp5-pmq3-9469",
+      "summary": "Project-scoped segment update lets a Project Owner escalate a segment to a global (root-managed) segment or relocate it into another project",
+      "severity": "medium",
+      "cvss_score": null,
+      "ecosystem": "npm",
+      "package": "unleash-server",
+      "published_at": "2026-12-22T15:46:40Z",
+      "credits": 3
+    },
+    {
       "repo": "insumerapi/mppx-condition-gate",
       "ghsa_id": "GHSA-jxpm-8jpg-38xc",
       "cve_id": null,
