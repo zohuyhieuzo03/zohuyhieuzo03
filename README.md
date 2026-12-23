@@ -34,7 +34,7 @@
 Independent vulnerability research on open-source projects, disclosed privately through GitHub Security Advisories. Updated daily from the advisories I'm credited on:
 
 <!-- advisories:start -->
-**30 published advisories** (1 critical, 7 high, 16 medium, 6 low).
+**41 published advisories** (1 critical, 9 high, 22 medium, 9 low).
 
 | Severity | Project | Issue | CVE |
 |---|---|---|---|
@@ -45,11 +45,11 @@ Independent vulnerability research on open-source projects, disclosed privately 
 | 🟠 High 7.5 | [fast-csv](https://github.com/C2FO/fast-csv/security/advisories/GHSA-5c2q-v5mr-xv2r) | @fast-csv/parse is vulnerable to denial of service via unterminated rows and quoted fields | – |
 | 🟠 High 7.1 | [sharp](https://github.com/code16/sharp/security/advisories/GHSA-qjrw-7726-v758) | Embed form endpoints act as a signing oracle for upload path signatures, allowing arbitrary file read (bypass of GHSA-4qrp-9h7g-2ppj) | – |
 | 🟠 High 7.1 | [sharp](https://github.com/code16/sharp/security/advisories/GHSA-hf69-p9w2-m92c) | Quick creation endpoints do not authorize the form entity, allowing records to be created in any entity (bypass of GHSA-vmwx-m75v-qvch) | – |
+| 🟠 High 7.1 | [llama-stack](https://github.com/ogx-ai/ogx/security/advisories/GHSA-x2xp-mpwv-4hjg) | Cross-tenant broken object level authorization in the built-in Skills provider | – |
 | 🟠 High 7.1 | [ogx](https://github.com/ogx-ai/ogx/security/advisories/GHSA-x2xp-mpwv-4hjg) | Cross-tenant broken object level authorization in the built-in Skills provider | – |
-| 🟡 Medium 6.8 | [filebrowser](https://github.com/gtsteffaniak/filebrowser/security/advisories/GHSA-823x-gh7f-grmf) | Symlinks bypass user scopes and deny rules on watcher, download, upload, copy, view and WebDAV | – |
-| 🟡 Medium 6.5 | [anymd](https://github.com/SylphxAI/anymd/security/advisories/GHSA-8xpx-j7h9-4fpf) | EPUB spine repetition causes unbounded output/CPU/memory amplification in the read path (11 KB file -> minutes of CPU or OOM) | – |
+| 🟠 High 7.1 | [zot](https://github.com/project-zot/zot/security/advisories/GHSA-mx26-9gpq-v99x) | API-key authentication uses a stale group-membership snapshot, so revoking a user's group does not take effect for existing API keys | – |
 
-Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (20 more).
+Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (31 more).
 <!-- advisories:end -->
 
 ### 🧰 Projects

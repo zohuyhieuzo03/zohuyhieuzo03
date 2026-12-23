@@ -93,6 +93,19 @@
       "credits": 1
     },
     {
+      "repo": "meta-llama/llama-stack",
+      "ghsa_id": "GHSA-x2xp-mpwv-4hjg",
+      "cve_id": null,
+      "url": "https://github.com/ogx-ai/ogx/security/advisories/GHSA-x2xp-mpwv-4hjg",
+      "summary": "Cross-tenant broken object level authorization in the built-in Skills provider",
+      "severity": "high",
+      "cvss_score": 7.1,
+      "ecosystem": "pip",
+      "package": "ogx",
+      "published_at": "2026-11-27T02:32:02Z",
+      "credits": 4
+    },
+    {
       "repo": "ogx-ai/ogx",
       "ghsa_id": "GHSA-x2xp-mpwv-4hjg",
       "cve_id": null,
@@ -104,6 +117,19 @@
       "package": "ogx",
       "published_at": "2026-11-27T02:32:02Z",
       "credits": 4
+    },
+    {
+      "repo": "project-zot/zot",
+      "ghsa_id": "GHSA-mx26-9gpq-v99x",
+      "cve_id": null,
+      "url": "https://github.com/project-zot/zot/security/advisories/GHSA-mx26-9gpq-v99x",
+      "summary": "API-key authentication uses a stale group-membership snapshot, so revoking a user's group does not take effect for existing API keys",
+      "severity": "high",
+      "cvss_score": 7.1,
+      "ecosystem": "go",
+      "package": "zotregistry.dev/zot/v2",
+      "published_at": "2026-12-08T17:51:40Z",
+      "credits": 1
     },
     {
       "repo": "gtsteffaniak/filebrowser",
@@ -184,6 +210,19 @@
       "credits": 2
     },
     {
+      "repo": "mockoon/mockoon",
+      "ghsa_id": "GHSA-472c-w998-4r59",
+      "cve_id": null,
+      "url": "https://github.com/mockoon/mockoon/security/advisories/GHSA-472c-w998-4r59",
+      "summary": "ReDoS via unescaped, attacker-controlled regex in CRUD _like/_start/_end filters causes complete event-loop lockup",
+      "severity": "medium",
+      "cvss_score": 5.3,
+      "ecosystem": "npm",
+      "package": "@mockoon/commons-server",
+      "published_at": "2026-12-04T08:49:23Z",
+      "credits": 1
+    },
+    {
       "repo": "code16/sharp",
       "ghsa_id": "GHSA-hwv8-c873-554w",
       "cve_id": null,
@@ -197,6 +236,45 @@
       "credits": 1
     },
     {
+      "repo": "project-zot/zot",
+      "ghsa_id": "GHSA-222h-h576-425g",
+      "cve_id": null,
+      "url": "https://github.com/project-zot/zot/security/advisories/GHSA-222h-h576-425g",
+      "summary": "Conditional repository-read denial bypass in GraphQL Search metadata on zot v2.1.23",
+      "severity": "medium",
+      "cvss_score": 4.3,
+      "ecosystem": "go",
+      "package": "zotregistry.dev/zot/v2",
+      "published_at": "2026-12-08T17:49:55Z",
+      "credits": 3
+    },
+    {
+      "repo": "project-zot/zot",
+      "ghsa_id": "GHSA-g9wm-7xj5-4vj9",
+      "cve_id": null,
+      "url": "https://github.com/project-zot/zot/security/advisories/GHSA-g9wm-7xj5-4vj9",
+      "summary": "ImageListWithCVEFixed GraphQL resolver has no repository-authorization check, creating a private-repository existence oracle",
+      "severity": "medium",
+      "cvss_score": 4.3,
+      "ecosystem": "go",
+      "package": "zotregistry.dev/zot/v2",
+      "published_at": "2026-12-08T17:52:43Z",
+      "credits": 1
+    },
+    {
+      "repo": "project-zot/zot",
+      "ghsa_id": "GHSA-r2qx-j2v3-rpcx",
+      "cve_id": null,
+      "url": "https://github.com/project-zot/zot/security/advisories/GHSA-r2qx-j2v3-rpcx",
+      "summary": "storage.maxRepos repo-count quota is bypassed by creating repositories via blob upload instead of a manifest push",
+      "severity": "medium",
+      "cvss_score": 4.3,
+      "ecosystem": "go",
+      "package": "zotregistry.dev/zot/v2",
+      "published_at": "2026-12-08T17:55:34Z",
+      "credits": 2
+    },
+    {
       "repo": "gtsteffaniak/filebrowser",
       "ghsa_id": "GHSA-gmpm-w684-9jp8",
       "cve_id": null,
@@ -207,6 +285,19 @@
       "ecosystem": "go",
       "package": "github.com/gtsteffaniak/filebrowser/backend",
       "published_at": "2026-12-09T21:46:18Z",
+      "credits": 1
+    },
+    {
+      "repo": "kedacore/keda",
+      "ghsa_id": "GHSA-2888-9c3p-wjq9",
+      "cve_id": null,
+      "url": "https://github.com/kedacore/keda/security/advisories/GHSA-2888-9c3p-wjq9",
+      "summary": "Namespaced CloudEventSource receives CloudEvents from other namespaces",
+      "severity": "medium",
+      "cvss_score": 4.3,
+      "ecosystem": "go",
+      "package": "github.com/kedacore/keda/v2",
+      "published_at": "2026-12-15T12:40:24Z",
       "credits": 1
     },
     {
@@ -234,6 +325,19 @@
       "package": "eml-parser",
       "published_at": "2026-11-30T10:15:04Z",
       "credits": 2
+    },
+    {
+      "repo": "gtema/openstack",
+      "ghsa_id": "GHSA-39fp-fwqf-hfjv",
+      "cve_id": null,
+      "url": "https://github.com/gtema/openstack/security/advisories/GHSA-39fp-fwqf-hfjv",
+      "summary": "osc image image download writes to a server-controlled path (Glance image name used as destination, path traversal / arbitrary file write)",
+      "severity": "medium",
+      "cvss_score": null,
+      "ecosystem": "rust",
+      "package": "openstack_cli",
+      "published_at": "2026-12-08T08:56:05Z",
+      "credits": 1
     },
     {
       "repo": "CaviraOSS/LongMemory",
@@ -327,6 +431,19 @@
       "credits": 1
     },
     {
+      "repo": "HKUDS/LightRAG",
+      "ghsa_id": "GHSA-2hpr-v6hm-p5v5",
+      "cve_id": null,
+      "url": "https://github.com/HKUDS/LightRAG/security/advisories/GHSA-2hpr-v6hm-p5v5",
+      "summary": "Streaming error handlers (/api/generate, /api/chat, /query/stream) still leak raw provider exception text, missed by the prior raw-exception-message fix",
+      "severity": "low",
+      "cvss_score": 3.7,
+      "ecosystem": "pip",
+      "package": "lightrag-hku",
+      "published_at": "2026-12-03T12:55:38Z",
+      "credits": 2
+    },
+    {
       "repo": "fallow-rs/fallow",
       "ghsa_id": "GHSA-h858-c8f4-h92c",
       "cve_id": null,
@@ -350,6 +467,19 @@
       "ecosystem": "pip",
       "package": "mcp-atlassian",
       "published_at": "2026-11-12T05:14:52Z",
+      "credits": 1
+    },
+    {
+      "repo": "project-zot/zot",
+      "ghsa_id": "GHSA-3mv5-2rrr-prqj",
+      "cve_id": null,
+      "url": "https://github.com/project-zot/zot/security/advisories/GHSA-3mv5-2rrr-prqj",
+      "summary": "OIDC token-exchange proxy can be made to forward a Zot-local API key to the configured upstream token endpoint via un-parsed request channels",
+      "severity": "low",
+      "cvss_score": 3.0,
+      "ecosystem": "go",
+      "package": "zotregistry.dev/zot/v2",
+      "published_at": "2026-12-08T17:56:47Z",
       "credits": 1
     },
     {
@@ -390,6 +520,19 @@
       "package": "simplesamlphp/saml2",
       "published_at": "2026-12-14T22:15:32Z",
       "credits": 2
+    },
+    {
+      "repo": "amberframework/amber",
+      "ghsa_id": "GHSA-9hq8-6927-x3x7",
+      "cve_id": null,
+      "url": "https://github.com/amberframework/amber/security/advisories/GHSA-9hq8-6927-x3x7",
+      "summary": "CSRF token survives regenerate_session!, so a pre-login token stays valid after sign-in (session fixation bypasses CSRF check)",
+      "severity": "low",
+      "cvss_score": null,
+      "ecosystem": "other",
+      "package": "amber",
+      "published_at": "2026-12-22T20:44:20Z",
+      "credits": 1
     }
   ]
 }
