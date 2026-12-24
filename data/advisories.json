@@ -28,6 +28,19 @@
       "credits": 1
     },
     {
+      "repo": "MeshInspector/MeshLib",
+      "ghsa_id": "GHSA-xmwj-w6m9-4mmm",
+      "cve_id": null,
+      "url": "https://github.com/MeshInspector/MeshLib/security/advisories/GHSA-xmwj-w6m9-4mmm",
+      "summary": "Zip-Slip in decompressZip_ allows arbitrary file write when opening a crafted .mru/.3mf/.zip file",
+      "severity": "high",
+      "cvss_score": 7.8,
+      "ecosystem": "pip",
+      "package": "meshlib",
+      "published_at": "2026-12-23T18:39:53Z",
+      "credits": 1
+    },
+    {
       "repo": "SecOps-7/MikroDash",
       "ghsa_id": "GHSA-mcwr-rm79-fr4h",
       "cve_id": null,
