@@ -34,7 +34,7 @@
 Independent vulnerability research on open-source projects, disclosed privately through GitHub Security Advisories. Updated daily from the advisories I'm credited on:
 
 <!-- advisories:start -->
-**42 published advisories** (1 critical, 10 high, 22 medium, 9 low).
+**43 published advisories** (1 critical, 11 high, 22 medium, 9 low).
 
 | Severity | Project | Issue | CVE |
 |---|---|---|---|
@@ -44,12 +44,12 @@ Independent vulnerability research on open-source projects, disclosed privately 
 | 🟠 High 7.7 | [MikroDash](https://github.com/SecOps-7/MikroDash/security/advisories/GHSA-mcwr-rm79-fr4h) | A delegated device manager could redirect a router and receive its stored RouterOS password | – |
 | 🟠 High 7.5 | [ImageScript](https://github.com/imagescript/ImageScript/security/advisories/GHSA-6wqx-h379-jg8r) | Unbounded WOFF table allocation / decompression bomb in fromWOFF() lets a small SVG or font exhaust memory (bypasses maxPixels) | – |
 | 🟠 High 7.5 | [fast-csv](https://github.com/C2FO/fast-csv/security/advisories/GHSA-5c2q-v5mr-xv2r) | @fast-csv/parse is vulnerable to denial of service via unterminated rows and quoted fields | – |
+| 🟠 High 7.4 | [go-fsimpl](https://github.com/hairyhenderson/go-fsimpl/security/advisories/GHSA-xfhg-q3xp-g7gx) | GHSL-2026-360: Base-prefix escape and GET→POST request injection via ValidPath/SubURL parser mismatch (vaultfs, consulfs, httpfs) | – |
 | 🟠 High 7.1 | [sharp](https://github.com/code16/sharp/security/advisories/GHSA-qjrw-7726-v758) | Embed form endpoints act as a signing oracle for upload path signatures, allowing arbitrary file read (bypass of GHSA-4qrp-9h7g-2ppj) | – |
 | 🟠 High 7.1 | [sharp](https://github.com/code16/sharp/security/advisories/GHSA-hf69-p9w2-m92c) | Quick creation endpoints do not authorize the form entity, allowing records to be created in any entity (bypass of GHSA-vmwx-m75v-qvch) | – |
 | 🟠 High 7.1 | [llama-stack](https://github.com/ogx-ai/ogx/security/advisories/GHSA-x2xp-mpwv-4hjg) | Cross-tenant broken object level authorization in the built-in Skills provider | – |
-| 🟠 High 7.1 | [ogx](https://github.com/ogx-ai/ogx/security/advisories/GHSA-x2xp-mpwv-4hjg) | Cross-tenant broken object level authorization in the built-in Skills provider | – |
 
-Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (32 more).
+Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (33 more).
 <!-- advisories:end -->
 
 ### 🧰 Projects
