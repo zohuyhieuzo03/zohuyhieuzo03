@@ -197,6 +197,19 @@
       "credits": 1
     },
     {
+      "repo": "StevenLooman/async_upnp_client",
+      "ghsa_id": "GHSA-rj4f-6hm8-265v",
+      "cve_id": null,
+      "url": "https://github.com/StevenLooman/async_upnp_client/security/advisories/GHSA-rj4f-6hm8-265v",
+      "summary": "Unbounded UpnpEventHandler._backlog lets an unauthenticated NOTIFY flood with distinct SIDs exhaust memory (DoS)",
+      "severity": "medium",
+      "cvss_score": 6.5,
+      "ecosystem": "pip",
+      "package": "async-upnp-client",
+      "published_at": "2026-12-30T11:08:01Z",
+      "credits": 1
+    },
+    {
       "repo": "sipcapture/homer",
       "ghsa_id": "GHSA-9r5f-8f6c-8pff",
       "cve_id": null,
