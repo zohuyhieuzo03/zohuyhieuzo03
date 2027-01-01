@@ -509,6 +509,19 @@
       "credits": 1
     },
     {
+      "repo": "tuwukee/jwt_sessions",
+      "ghsa_id": "GHSA-mfgg-9wqv-c5hw",
+      "cve_id": null,
+      "url": "https://github.com/tuwukee/jwt_sessions/security/advisories/GHSA-mfgg-9wqv-c5hw",
+      "summary": "Memory store: Session.flush_all leaves namespaced refresh tokens valid",
+      "severity": "low",
+      "cvss_score": 3.1,
+      "ecosystem": "rubygems",
+      "package": "jwt_sessions",
+      "published_at": "2026-12-23T22:34:32Z",
+      "credits": 1
+    },
+    {
       "repo": "project-zot/zot",
       "ghsa_id": "GHSA-3mv5-2rrr-prqj",
       "cve_id": null,

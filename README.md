@@ -34,7 +34,7 @@
 Independent vulnerability research on open-source projects, disclosed privately through GitHub Security Advisories. Updated daily from the advisories I'm credited on:
 
 <!-- advisories:start -->
-**44 published advisories** (1 critical, 11 high, 23 medium, 9 low).
+**45 published advisories** (1 critical, 11 high, 23 medium, 10 low).
 
 | Severity | Project | Issue | CVE |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Independent vulnerability research on open-source projects, disclosed privately 
 | 🟠 High 7.1 | [sharp](https://github.com/code16/sharp/security/advisories/GHSA-hf69-p9w2-m92c) | Quick creation endpoints do not authorize the form entity, allowing records to be created in any entity (bypass of GHSA-vmwx-m75v-qvch) | – |
 | 🟠 High 7.1 | [llama-stack](https://github.com/ogx-ai/ogx/security/advisories/GHSA-x2xp-mpwv-4hjg) | Cross-tenant broken object level authorization in the built-in Skills provider | – |
 
-Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (34 more).
+Full list: [greyscope.fyi/research](https://greyscope.fyi/research) (35 more).
 <!-- advisories:end -->
 
 ### 🧰 Projects
